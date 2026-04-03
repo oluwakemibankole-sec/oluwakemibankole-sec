@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Oluwakemi Bankole 👋
 
-<!--
-**oluwakemibankole-sec/oluwakemibankole-sec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity Analyst | Penetration Tester | SOC Analyst Learner
 
-Here are some ideas to get you started:
+I am building hands-on cybersecurity projects focused on threat detection, phishing analysis, vulnerability assessment, and incident investigation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔥 Featured Projects
+- SOC Analyst Lab – Threat Detection & Log Investigation
+- Phishing Investigation Lab
+- Vulnerability Assessment Lab
+
+## 🛠️ Tools
+- Kali Linux
+- Nmap
+- Wireshark
+- Metasploit
+- Windows Event Viewer
+- Splunk
+
+## 📚 Currently Learning
+- SOC operations
+- Threat detection
+- Incident response
+- MITRE ATT&CK mapping
+- SIEM investigation workflows
+
+## 📫 Connect With Me
+- LinkedIn: www.linkedin.com/in/oluwakemibankole1
